@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-23T19:58:16.043Z",
-  "windowLabel": "2026-08-23 to 2026-11-23",
+  "generatedAt": "2026-11-30T20:58:31.888Z",
+  "windowLabel": "2026-08-30 to 2026-11-30",
   "monthly": [
     {
       "month": "August 2026",
       "period": "2026-08",
-      "orders": 60,
-      "revenue": 12978.72,
-      "transactions": 61
+      "orders": 15,
+      "revenue": 4335.08,
+      "transactions": 16
     },
     {
       "month": "September 2026",
@@ -26,43 +26,43 @@
   ],
   "combined": {
     "executiveSummary": {
-      "totalOrders": 1082,
-      "totalRevenue": 181803.07,
-      "totalTransactions": 1098,
-      "averageOrderValue": 168.03
+      "totalOrders": 1106,
+      "totalRevenue": 191583.06,
+      "totalTransactions": 1128,
+      "averageOrderValue": 173.22
     },
     "paymentMethodSummary": [
       {
         "paymentMethod": "Shopify Payments",
-        "transactions": 828,
+        "transactions": 850,
         "transactionPct": 75.4,
-        "revenue": 150497.9,
+        "revenue": 158572.56,
         "revenuePct": 84,
-        "avgOrderValue": 181.76
+        "avgOrderValue": 186.56
       },
       {
         "paymentMethod": "Stripe",
         "transactions": 176,
-        "transactionPct": 16,
+        "transactionPct": 15.6,
         "revenue": 25694.93,
-        "revenuePct": 14.3,
+        "revenuePct": 13.6,
         "avgOrderValue": 145.99
       },
       {
         "paymentMethod": "Gift Card",
-        "transactions": 56,
-        "transactionPct": 5.1,
-        "revenue": 2566.21,
-        "revenuePct": 1.4,
-        "avgOrderValue": 45.83
+        "transactions": 63,
+        "transactionPct": 5.6,
+        "revenue": 3591.98,
+        "revenuePct": 1.9,
+        "avgOrderValue": 57.02
       },
       {
         "paymentMethod": "Manual Payment",
-        "transactions": 24,
-        "transactionPct": 2.2,
-        "revenue": 318.71,
-        "revenuePct": 0.2,
-        "avgOrderValue": 13.28
+        "transactions": 26,
+        "transactionPct": 2.3,
+        "revenue": 788.38,
+        "revenuePct": 0.4,
+        "avgOrderValue": 30.32
       },
       {
         "paymentMethod": "Klarna",
@@ -73,91 +73,91 @@
         "avgOrderValue": 0
       },
       {
-        "paymentMethod": "Tiktok Shop",
-        "transactions": 5,
-        "transactionPct": 0.5,
-        "revenue": 133.48,
-        "revenuePct": 0.1,
-        "avgOrderValue": 26.7
-      },
-      {
         "paymentMethod": "Shopify Store Credit",
         "transactions": 3,
         "transactionPct": 0.3,
         "revenue": 2.05,
         "revenuePct": 0,
         "avgOrderValue": 0.68
+      },
+      {
+        "paymentMethod": "Tiktok Shop",
+        "transactions": 3,
+        "transactionPct": 0.3,
+        "revenue": 58.83,
+        "revenuePct": 0,
+        "avgOrderValue": 19.61
+      },
+      {
+        "paymentMethod": "Shop Cash",
+        "transactions": 1,
+        "transactionPct": 0.1,
+        "revenue": 4.82,
+        "revenuePct": 0,
+        "avgOrderValue": 4.82
       }
     ],
     "topPaymentMethods": [
       {
         "paymentMethod": "Shopify Payments",
         "transactionPct": 75.4,
-        "transactions": 828,
-        "revenue": 150497.9
+        "transactions": 850,
+        "revenue": 158572.56
       },
       {
         "paymentMethod": "Stripe",
-        "transactionPct": 16,
+        "transactionPct": 15.6,
         "transactions": 176,
         "revenue": 25694.93
       },
       {
         "paymentMethod": "Gift Card",
-        "transactionPct": 5.1,
-        "transactions": 56,
-        "revenue": 2566.21
+        "transactionPct": 5.6,
+        "transactions": 63,
+        "revenue": 3591.98
       }
     ]
   },
   "brands": {
     "CORRO": {
       "executiveSummary": {
-        "totalOrders": 762,
-        "totalRevenue": 138351.21,
-        "totalTransactions": 797,
-        "averageOrderValue": 181.56
+        "totalOrders": 785,
+        "totalRevenue": 148206.95,
+        "totalTransactions": 828,
+        "averageOrderValue": 188.8
       },
       "paymentMethodSummary": [
         {
           "paymentMethod": "Shopify Payments",
-          "transactions": 721,
-          "transactionPct": 90.5,
-          "revenue": 132930.67,
-          "revenuePct": 97.9,
-          "avgOrderValue": 184.37
+          "transactions": 744,
+          "transactionPct": 89.9,
+          "revenue": 141077.68,
+          "revenuePct": 97.1,
+          "avgOrderValue": 189.62
         },
         {
           "paymentMethod": "Gift Card",
-          "transactions": 56,
-          "transactionPct": 7,
-          "revenue": 2566.21,
-          "revenuePct": 1.9,
-          "avgOrderValue": 45.83
+          "transactions": 63,
+          "transactionPct": 7.6,
+          "revenue": 3591.98,
+          "revenuePct": 2.5,
+          "avgOrderValue": 57.02
         },
         {
           "paymentMethod": "Manual Payment",
-          "transactions": 6,
-          "transactionPct": 0.8,
-          "revenue": 129.01,
-          "revenuePct": 0.1,
-          "avgOrderValue": 21.5
+          "transactions": 8,
+          "transactionPct": 1,
+          "revenue": 602.08,
+          "revenuePct": 0.4,
+          "avgOrderValue": 75.26
         },
         {
           "paymentMethod": "Klarna",
           "transactions": 6,
-          "transactionPct": 0.8,
+          "transactionPct": 0.7,
           "revenue": 0,
           "revenuePct": 0,
           "avgOrderValue": 0
-        },
-        {
-          "paymentMethod": "Tiktok Shop",
-          "transactions": 5,
-          "transactionPct": 0.6,
-          "revenue": 133.48,
-          "revenuePct": 0.1,
-          "avgOrderValue": 26.7
         },
         {
           "paymentMethod": "Shopify Store Credit",
@@ -166,26 +166,42 @@
           "revenue": 2.05,
           "revenuePct": 0,
           "avgOrderValue": 0.68
+        },
+        {
+          "paymentMethod": "Tiktok Shop",
+          "transactions": 3,
+          "transactionPct": 0.4,
+          "revenue": 58.83,
+          "revenuePct": 0,
+          "avgOrderValue": 19.61
+        },
+        {
+          "paymentMethod": "Shop Cash",
+          "transactions": 1,
+          "transactionPct": 0.1,
+          "revenue": 4.82,
+          "revenuePct": 0,
+          "avgOrderValue": 4.82
         }
       ],
       "topPaymentMethods": [
         {
           "paymentMethod": "Shopify Payments",
-          "transactionPct": 90.5,
-          "transactions": 721,
-          "revenue": 132930.67
+          "transactionPct": 89.9,
+          "transactions": 744,
+          "revenue": 141077.68
         },
         {
           "paymentMethod": "Gift Card",
-          "transactionPct": 7,
-          "transactions": 56,
-          "revenue": 2566.21
+          "transactionPct": 7.6,
+          "transactions": 63,
+          "revenue": 3591.98
         },
         {
           "paymentMethod": "Manual Payment",
-          "transactionPct": 0.8,
-          "transactions": 6,
-          "revenue": 129.01
+          "transactionPct": 1,
+          "transactions": 8,
+          "revenue": 602.08
         }
       ],
       "providers": [
@@ -193,13 +209,19 @@
           "provider": "Shopify Payments",
           "availableInShopify": "Yes",
           "used": "Yes",
-          "transactions": 721
+          "transactions": 744
         },
         {
           "provider": "Gift Card",
           "availableInShopify": "Not configured",
           "used": "Yes",
-          "transactions": 56
+          "transactions": 63
+        },
+        {
+          "provider": "Manual Payment",
+          "availableInShopify": "Yes",
+          "used": "Yes",
+          "transactions": 8
         },
         {
           "provider": "Klarna",
@@ -208,22 +230,22 @@
           "transactions": 6
         },
         {
-          "provider": "Manual Payment",
-          "availableInShopify": "Yes",
+          "provider": "Shopify Store Credit",
+          "availableInShopify": "Not configured",
           "used": "Yes",
-          "transactions": 6
+          "transactions": 3
         },
         {
           "provider": "Tiktok Shop",
           "availableInShopify": "Not configured",
           "used": "Yes",
-          "transactions": 5
+          "transactions": 3
         },
         {
-          "provider": "Shopify Store Credit",
+          "provider": "Shop Cash",
           "availableInShopify": "Not configured",
           "used": "Yes",
-          "transactions": 3
+          "transactions": 1
         },
         {
           "provider": "PayPal",
@@ -248,9 +270,9 @@
         {
           "month": "August 2026",
           "period": "2026-08",
-          "orders": 57,
-          "revenue": 12684.84,
-          "transactions": 58
+          "orders": 14,
+          "revenue": 4122.15,
+          "transactions": 15
         },
         {
           "month": "September 2026",
@@ -270,55 +292,55 @@
     },
     "CAVALI": {
       "executiveSummary": {
-        "totalOrders": 320,
-        "totalRevenue": 43451.86,
-        "totalTransactions": 301,
-        "averageOrderValue": 135.79
+        "totalOrders": 321,
+        "totalRevenue": 43376.11,
+        "totalTransactions": 300,
+        "averageOrderValue": 135.13
       },
       "paymentMethodSummary": [
         {
           "paymentMethod": "Stripe",
           "transactions": 176,
-          "transactionPct": 58.5,
+          "transactionPct": 58.7,
           "revenue": 25694.93,
-          "revenuePct": 59.1,
+          "revenuePct": 59.2,
           "avgOrderValue": 145.99
         },
         {
           "paymentMethod": "Shopify Payments",
-          "transactions": 107,
-          "transactionPct": 35.5,
-          "revenue": 17567.23,
-          "revenuePct": 40.4,
-          "avgOrderValue": 164.18
+          "transactions": 106,
+          "transactionPct": 35.3,
+          "revenue": 17494.88,
+          "revenuePct": 40.3,
+          "avgOrderValue": 165.05
         },
         {
           "paymentMethod": "Manual Payment",
           "transactions": 18,
           "transactionPct": 6,
-          "revenue": 189.7,
+          "revenue": 186.3,
           "revenuePct": 0.4,
-          "avgOrderValue": 10.54
+          "avgOrderValue": 10.35
         }
       ],
       "topPaymentMethods": [
         {
           "paymentMethod": "Stripe",
-          "transactionPct": 58.5,
+          "transactionPct": 58.7,
           "transactions": 176,
           "revenue": 25694.93
         },
         {
           "paymentMethod": "Shopify Payments",
-          "transactionPct": 35.5,
-          "transactions": 107,
-          "revenue": 17567.23
+          "transactionPct": 35.3,
+          "transactions": 106,
+          "revenue": 17494.88
         },
         {
           "paymentMethod": "Manual Payment",
           "transactionPct": 6,
           "transactions": 18,
-          "revenue": 189.7
+          "revenue": 186.3
         }
       ],
       "providers": [
@@ -332,7 +354,7 @@
           "provider": "Shopify Payments",
           "availableInShopify": "Yes",
           "used": "Yes",
-          "transactions": 107
+          "transactions": 106
         },
         {
           "provider": "Manual Payment",
@@ -369,9 +391,9 @@
         {
           "month": "August 2026",
           "period": "2026-08",
-          "orders": 3,
-          "revenue": 293.88,
-          "transactions": 3
+          "orders": 1,
+          "revenue": 212.93,
+          "transactions": 1
         },
         {
           "month": "September 2026",
